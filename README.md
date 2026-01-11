@@ -1,3 +1,5 @@
+## CUSTOM IMAGES HAVE BEEN PUT ON HOLD
+
 # DMG WIZARD
 Create DMGs and Installers easily and quickly with this tool!
 
